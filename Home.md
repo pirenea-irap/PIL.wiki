@@ -1,8 +1,10 @@
 PIL is for PIRENEA LabView Software or PILotage of PIRENEA.
 ## Installation
 ### Prerequisites
-* LabVIEW 17.0 32 bits or later
-* Selected modules during installation:
+* LabVIEW 18.0 (Spring) 32 bits or later.
+* LabVIEW Modules and Drivers to install:
+
+![test](images/PIL1.png) <!-- .element height="50%" width="50%" -->
 
 ### Additional libraries
 * GXML for XML files, more convenient than LabVIEW XML package
