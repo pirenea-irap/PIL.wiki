@@ -4,7 +4,7 @@ PIL is for PIRENEA LabView Software or PILotage of PIRENEA.
 * LabVIEW 18.0 (Spring) 32 bits or later.
 * LabVIEW Modules and Drivers to install:
 
-![test](images/PIL1.png) <!-- .element height="50%" width="50%" -->
+![test](images/PIL1.png) <!-- .element height="30%" width="30%" -->
 
 ### Additional libraries
 * GXML for XML files, more convenient than LabVIEW XML package
