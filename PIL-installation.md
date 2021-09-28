@@ -1,12 +1,9 @@
-PIL is the LabVIEW Software for PIRENA (**PIL**otage de PIRENEA).
+PIL is the LabVIEW Software for PIRENEA (**PIL**otage de PIRENEA).
 
 ***
 
 ### Prerequisites
-* LabVIEW 18.0 (Spring 2018) 32 bits or later
-* List of LabVIEW Modules and Drivers
-
-![LabVIEW modules](images/PIL1.png)
+* LabVIEW 20.0 32 bits or later
 
 ### Additional libraries
 * GXML for XML files, more convenient than LabVIEW XML package
